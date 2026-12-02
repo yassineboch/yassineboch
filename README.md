@@ -1,4 +1,3 @@
-
 <div align="center">
   <img
     src="https://capsule-render.vercel.app/api?type=waving&color=0:071A33,50:0D47A1,100:2196F3&height=210&section=header&text=Full%20Stack%20Developer&fontSize=38&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Building%20useful%20things%20with%20code&descAlignY=58&descSize=16"
@@ -6,8 +5,12 @@
     alt="Blue developer banner"
   />
 
-  <h1>Hi, I'm Yassine Bouchoucha </h1>
-  <h3>Full Stack Developer | Software Development Student</h3>
+  <h1>Hi, I'm Yassine Bouchoucha 👋</h1>
+
+  <img
+    src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=42A5F5&center=true&vCenter=true&width=620&lines=Full+Stack+Developer;Software+Development+Student;Angular+%C2%B7+Node.js+%C2%B7+Spring+Boot;Looking+for+a+PFE+internship"
+    alt="Typing animation"
+  />
 
   <p>
     I enjoy building web applications, designing backend systems,
@@ -25,9 +28,6 @@
       <img src="https://img.shields.io/badge/LinkedIn-Connect-1976D2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
     </a>
   </p>
-
-  <img src="https://komarev.com/ghpvc/?username=YOUR_USERNAME&style=flat-square&color=1976D2" alt="Profile views" />
-
 </div>
 
 ---
@@ -40,6 +40,56 @@
 - 🌱 Improving my skills in Angular, Spring Boot, Node.js, and database design.
 - 🤝 Open to learning, collaboration, and interesting projects.
 - 📍 Tunisia
+
+---
+
+## 🚀 Projects
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>⚽ TunisianLeague</h3>
+      <p>
+        Tunisian football live: standings, results, predictions and league management
+        in one web app, for federations, clubs and supporters.
+        Presented at the ISET Charguia symposium.
+      </p>
+      <p>
+        <img src="https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=angular&logoColor=white" alt="Angular" />
+        <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js" />
+        <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
+      </p>
+      <p>
+        <a href="https://github.com/samarouni-dev/Tunisian_league">Frontend</a> ·
+        <a href="https://github.com/Ryankhlifi/TunisianLeague-Backend">Backend</a>
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🤝 FairMatch</h3>
+      <p>
+        Team project, deployed online in May 2026.
+      </p>
+      <p>
+        <a href="https://github.com/alouiahmed1408/FairMatch">View repository</a>
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🐔 BouchouchaVolailles</h3>
+      <p>
+        Personal project built with Python, deployed online in April 2026.
+      </p>
+      <p>
+        <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
+      </p>
+      <p>
+        <a href="https://github.com/yassineboch/BouchouchaVolailles">View repository</a>
+      </p>
+    </td>
+    <td width="50%" valign="top"></td>
+  </tr>
+</table>
 
 ---
 
@@ -67,43 +117,16 @@
 
 ---
 
----
-
-## 📊 GitHub Statistics
-
-<div align="center">
-
-  <img
-    height="165"
-    src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&hide_border=true&bg_color=071A33&title_color=42A5F5&icon_color=64B5F6&text_color=E3F2FD&rank_icon=github"
-    alt="GitHub statistics"
-  />
-
-  <img
-    height="165"
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&hide_border=true&bg_color=071A33&title_color=42A5F5&text_color=E3F2FD"
-    alt="Most used languages"
-  />
-
-  <img
-    width="70%"
-    src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR_USERNAME&hide_border=true&background=071A33&ring=42A5F5&fire=2196F3&currStreakLabel=E3F2FD&sideLabels=E3F2FD&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=90CAF9"
-    alt="GitHub contribution streak"
-  />
-
-</div>
-
----
-
 ## 🐍 Contribution Activity
 
 <div align="center">
-
-  <img
-    src="https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_USERNAME/output/github-contribution-grid-snake-dark.svg"
-    alt="Contribution snake animation"
-  />
-
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/yassineboch/yassineboch/output/github-contribution-grid-snake-dark.svg" />
+    <img
+      src="https://raw.githubusercontent.com/yassineboch/yassineboch/output/github-contribution-grid-snake.svg"
+      alt="Contribution snake animation"
+    />
+  </picture>
 </div>
 
 ---
@@ -111,7 +134,6 @@
 ## 📫 Connect With Me
 
 <div align="center">
-
   <a href="https://github.com/yassineboch">
     <img src="https://img.shields.io/badge/GitHub-0D47A1?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
   </a>
@@ -124,4 +146,9 @@
 
   <h3>Thanks for visiting my profile! ⭐</h3>
 
+  <img
+    src="https://capsule-render.vercel.app/api?type=waving&color=0:2196F3,50:0D47A1,100:071A33&height=120&section=footer&animation=twinkling"
+    width="100%"
+    alt="Footer wave"
+  />
 </div>
